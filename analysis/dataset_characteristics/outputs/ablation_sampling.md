@@ -7,6 +7,8 @@ We selected 150 of the [594 tasks](../../../results/migration_run_results_202606
 | Repository snapshots | 151 | 90 | 85–100 | 0.0721 | 0.1442 |
 | Directed library pairs | 48 | 35 | 31–40 | 0.4473 | 0.4473 |
 
+The sample covered 90 repository snapshots and 35 directed library pairs, both within the 95% reference ranges for random samples of the same size. We found **no statistically significant imbalance** in either distribution relative to the full benchmark.
+
 We selected these two characteristics for a follow-up analysis after a broader balance check. Holm’s correction applies to the two comparisons shown here.
 
 The reference ranges count distinct groups in 100,000 samples of 150 tasks drawn without replacement. To reproduce the draws, use the [task list](ablation_characteristics.csv) in case-ID order, initialize `rng = random.Random(20261216)` once and repeat `rng.sample(range(594), 150)`. The `sampled` column marks the original sample with 1.
