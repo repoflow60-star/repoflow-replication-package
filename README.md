@@ -13,11 +13,11 @@ The package is intended for public release. It excludes private/proprietary benc
 - `results/migration_run_results_20260624/`
   Compact open-source migration outputs for the full 594-case dataset and the seed-42 150-case subset. Each run contains `results.jsonl`, `description.md`, and repository-relative diff files.
 - `analysis/dataset_characteristics/outputs/`
-  Generated dataset-characteristics output for the open-source benchmark.
+  Open-source dataset characteristics and [ablation sampling results](analysis/dataset_characteristics/outputs/ablation_sampling.md).
 - `analysis/migration_characteristics/outputs/`
-  Generated migration-output characteristics.
+  Migration-output characteristics and [measurements of pairwise token usage, API calls and RepoFlow runtime](analysis/migration_characteristics/outputs/migration_measurements.md).
 - `analysis/figures/outputs/`
-  Generated figure/table data and rendered SVG/PNG figures for the open-source comparisons.
+  Generated figure/table data, rendered SVG/PNG figures and [statistical tests for Figs. 3 and 6](analysis/figures/outputs/statistical_tests.md).
 
 ## Benchmark Curation
 
